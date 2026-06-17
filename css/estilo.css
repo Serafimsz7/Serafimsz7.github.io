@@ -1,5 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 :root {
-    --cor-padrao: #c48600;
+    --cor-padrao: #2c4d7a;
+    --fundo-seção: #5f93dd;
+    --cor-barra: #bfd3f1;
 }
 
 *{
@@ -12,4 +16,106 @@
 html, body {
     min-height: 100vh;
     background-color: var(--cor-padrao);
+}
+
+main {
+    display: grid;
+    grid-template-columns: 30% 1fr;
+    gap: 16px;
+    margin: 20px;
+    font-family: "Roboto", sans-serif;
+}
+.esquerda, .experiencias, .educacao {
+    background-color: var(--fundo-seção);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.experiencias, .educacao {
+    padding: 10px;
+}
+
+.esquerda {
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+}
+
+.direita {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.data, i {
+    color:var (--cor-padrao);
+}
+
+ul {
+    list-style: none;
+}
+
+.imagem-esquerda {
+    position: relative;
+}
+
+.imagem-esquerda img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.imagem-esquerda h1 {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    text-align: center; 
+    color: #000000;
+}
+
+.pessoal, .habilidades, .linguagens {
+    padding: 16px;
+    line-height: 20px;
+}
+
+.progresso {
+    display: inline-block;
+    width: 100%;
+    height: 16px;
+    background-color: var(--cor-barra);
+    transition: 100ms ease;
+    border-radius: 20px;
+}
+
+.barra {
+    border-radius: 20px;
+    height: 100%;
+    background-color: var(--cor-padrao);
+}
+
+.nome-item {
+    font-weight: bolder;
+
+}
+
+footer {
+    color: rgb(255, 255, 255);
+    background-color: black;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+footer a {
+    color: var(--cor-padrao);
+    text-decoration: none;
+    padding: 5px;
+    transition: 300ms ease;
+    border: 2px solid transparent;
+    border-radius: 5px;
+}
+
+footer a:hover {
+    color: var (--cor-padrao);
+    border: 2px solid var(--cor-padrao);
 }
