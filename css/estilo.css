@@ -25,6 +25,13 @@ main {
     margin: 20px;
     font-family: "Roboto", sans-serif;
 }
+
+@media (max-width: 880px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
+
 .esquerda, .experiencias, .educacao {
     background-color: var(--fundo-seção);
     border-radius: 10px;
@@ -97,8 +104,8 @@ ul {
 }
 
 footer {
-    color: rgb(255, 255, 255);
-    background-color: black;
+    color: black;
+    background-color: var(--fundo-seção);
     padding: 24px;
     display: flex;
     justify-content: center;
@@ -107,7 +114,7 @@ footer {
 }
 
 footer a {
-    color: var(--cor-padrao);
+    color: #041c3f;
     text-decoration: none;
     padding: 5px;
     transition: 300ms ease;
